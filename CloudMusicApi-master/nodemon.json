@@ -1,0 +1,18 @@
+{
+  "watch": [
+    "module/**/*.js",
+    "server.js",
+    "app.js",
+    "util/**/*.js",
+    "plugins/**/*.js"
+  ],
+  "ext": "js,json",
+  "ignore": [
+    "node_modules/**",
+    "test/**",
+    "*.test.js",
+    ".git/**"
+  ],
+  "exec": "node app.js",
+  "delay": 500
+}
